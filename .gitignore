@@ -1,0 +1,19 @@
+# Compiled Java classes
+*.class
+bin/
+out/
+
+# Local database CSV persistence
+data/
+
+# IDE configurations
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS-generated files
+thumbs.db
+Desktop.ini
